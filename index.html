@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Local Oura Export</title>
+    <meta
+      name="description"
+      content="Simple personal site for a private Oura data export application."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero">
+        <p class="eyebrow">Personal Project</p>
+        <div class="hero-grid">
+          <article class="card hero-copy">
+            <h1>Local Oura Export</h1>
+            <p>
+              This is a small personal project that exports my Oura daily data
+              into local JSON files for private analysis. It is not a public
+              product or commercial service, and it is intended only for my own
+              use.
+            </p>
+            <div class="hero-links">
+              <a class="button primary" href="privacy.html">Privacy Policy</a>
+              <a class="button secondary" href="terms.html">Terms of Service</a>
+            </div>
+          </article>
+
+          <aside class="card hero-aside">
+            <section class="note">
+              <h2>What it does</h2>
+              <p>
+                Pulls daily Oura sleep, activity, and readiness data through the
+                Oura API and stores it locally for personal review.
+              </p>
+            </section>
+            <section class="note">
+              <h3>What it does not do</h3>
+              <ul>
+                <li>It does not sell data.</li>
+                <li>It does not share data with third parties.</li>
+                <li>It does not offer medical advice.</li>
+              </ul>
+            </section>
+            <section class="note">
+              <h3>Contact</h3>
+              <p>
+                Contact: <a href="https://github.com/dbcakadbc">github.com/dbcakadbc</a>
+              </p>
+            </section>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-grid">
+          <article class="card mini-card">
+            <h2>Private by design</h2>
+            <p>
+              The intended flow is local storage on my own machine. Authentication
+              tokens and exported files stay under my control unless I explicitly
+              move them elsewhere.
+            </p>
+          </article>
+          <article class="card mini-card">
+            <h2>Minimal scope</h2>
+            <p>
+              The application requests only the Oura scopes required for the
+              local export workflow, currently focused on personal and daily
+              summary data.
+            </p>
+          </article>
+          <article class="card mini-card">
+            <h2>Plain-language docs</h2>
+            <p>
+              The linked policy pages are intentionally short and specific so the
+              app registration has a real public home instead of placeholder text.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
